@@ -1,0 +1,94 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "cart-items": {
+      "type": "main-cart-items",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "cart-footer": {
+      "type": "main-cart-footer",
+      "blocks": {
+        "gift_DptGGD": {
+          "type": "gift",
+          "settings": {}
+        },
+        "subtotal": {
+          "type": "subtotal",
+          "settings": {}
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "gift_DptGGD",
+        "subtotal",
+        "buttons"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "padding_top": 20,
+        "padding_bottom": 40
+      }
+    },
+    "collection_list_AxYCFP": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_MdDGRK": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "swag"
+          }
+        },
+        "featured_collection_R4CTaL": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bouquet"
+          }
+        },
+        "featured_collection_cHUHJB": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wreath"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_MdDGRK",
+        "featured_collection_R4CTaL",
+        "featured_collection_cHUHJB"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "cart-items",
+    "cart-footer",
+    "collection_list_AxYCFP"
+  ]
+}

@@ -1,0 +1,264 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_GegdqH": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ETzhrf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Fleur Sereine",
+            "heading_size": "h2"
+          }
+        },
+        "text_pHCeaD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>フルール・スレーヌ<br/><br/>フランス語で「穏やかな花」を意味するこの言葉には、心にそっと寄り添い、日常に静かな彩りを添える——そんな想いが込められています。<br/>自然と調和した美しさ、凛としたやさしさを大切に、<br/>Fleur Sereine は、あなたの暮らしに穏やかなひとときを届けます。</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ETzhrf",
+        "text_pHCeaD"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/About-1.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_gTCnHE": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_wmFGn8": {
+          "type": "heading",
+          "settings": {
+            "heading": "\"花が枯れても美しく在り続けるように\"\"サステナブルな花の生産を通して\"",
+            "heading_size": "h2"
+          }
+        },
+        "text_bV9dWb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>私たちの理念は、「美しさ」「永続性」「サステナブル」という3つの軸で支えられています。<br/>これからも手仕事の温かみを大切に、一つひとつ丁寧に花を育み、乾燥させ、アレンジしていきます。</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_wmFGn8",
+        "text_bV9dWb"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/About-2.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_ezAALt": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_WKBmFt": {
+          "type": "heading",
+          "settings": {
+            "heading": "美しさ",
+            "heading_size": "h2"
+          }
+        },
+        "text_Yn4jwa": {
+          "type": "text",
+          "settings": {
+            "text": "<p>色合いや質感、その瞬間にしか生まれない花の表情を大切に、ひとつひとつ丁寧に向き合いながら仕立てています。一輪ごとに異なる花の表情を活かすため、乾かし方も束ね方もすべてがオーダーメイド。自然の記憶をそのままに留めた、世界にひとつの美しさです。<br/>暮らしにそっと寄り添いながら、時間とともに味わいを深めていきます。</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WKBmFt",
+        "text_Yn4jwa"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/About-3.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_km3bEb": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_ePwrkC": {
+          "type": "heading",
+          "settings": {
+            "heading": "永続性",
+            "heading_size": "h2"
+          }
+        },
+        "text_UAKgcL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>ドライフラワーでありながら、まるで摘みたてのような色合いを保つため、収穫後すぐに自社アトリエで手作業による乾燥と加工を行っています。余計な薬剤を使わず、自然の風合いをそのまま活かす製法で、時間が経っても美しさが続く花に。さらに、再生可能な素材による梱包や、環境に配慮した生産体制を整え、暮らしに永く寄り添うサステナブルな美しさを追求しています。<br/><br/></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ePwrkC",
+        "text_UAKgcL"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/About-4.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_THktYP": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_BYpBAa": {
+          "type": "heading",
+          "settings": {
+            "heading": "サステナブル",
+            "heading_size": "h2"
+          }
+        },
+        "text_txpyBf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>私たちはサステナブルな花づくりを目指し、無農薬・減農薬栽培の花を提携農家から仕入れ、自社アトリエで自然の色や香りを活かして手作業でドライ加工を施しています。包装には生分解性素材や再生紙を採用し、製品が土に還る仕組みも整えました。環境への負荷を最小限に抑えながら、やさしさを届けるものづくりに取り組んでいます。<br/><br/></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_BYpBAa",
+        "text_txpyBf"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/About-5.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "image_with_text_wK9hxA": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_xk4UeJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Store",
+            "heading_size": "h2"
+          }
+        },
+        "text_8TwJ9h": {
+          "type": "text",
+          "settings": {
+            "text": "<p>ヨーロッパの田舎に迷い込んだような、ナチュラルで洗練された空間です。インテリアにも映える上質なドライフラワーを取り揃え、ライフスタイルにそっと寄り添う提案を行っています。<br/><br/>表参道<br/><br/>〒000-1234<br/>東京都渋谷区神宮前1丁目1234-111<br/>Open:10:00-18:00</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xk4UeJ",
+        "text_8TwJ9h"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/About-6.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 20,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_GegdqH",
+    "image_with_text_gTCnHE",
+    "image_with_text_ezAALt",
+    "image_with_text_km3bEb",
+    "image_with_text_THktYP",
+    "image_with_text_wK9hxA"
+  ]
+}

@@ -1,0 +1,439 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "settings": {
+        "image": "shopify://shop_images/FV.png",
+        "image_overlay_opacity": 10,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-1",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_zBdYM4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hEVxqJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Fleur Sereine",
+            "heading_size": "h1"
+          }
+        },
+        "text_mzE6hM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>フルール・スレーヌ</p><p>フランス語で「穏やかな花」を意味するこの言葉には、<br/>心にそっと寄り添い、日常に静かな彩りを添える——そんな想いが込められています。<br/><br/>自然と調和した美しさ、凛としたやさしさを大切に、<br/>Fleur Sereine は、あなたの暮らしに穏やかなひとときを届けます。<br/><br/>Fleur Sereine<br/>フランス語で「穏やかな花」を意味するこの言葉には、心にそっと寄り添い、日常に静かな彩りを添える - そんな想いが込められています。</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hEVxqJ",
+        "text_mzE6hM"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".h2 {color: #b59f6e;}"
+      ],
+      "settings": {
+        "collection": "new-arrival",
+        "products_to_show": 4,
+        "title": "{{ section.settings.collection.title }}",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-be4b3f3f-7a42-4cf9-909f-1ec5a803a39c",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_7zCgJ4": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".h2 {color: #b59f6e;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "ranking",
+        "products_to_show": 4,
+        "title": "{{ section.settings.collection.title }}",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-be4b3f3f-7a42-4cf9-909f-1ec5a803a39c",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collage_XP8PT8": {
+      "type": "collage",
+      "blocks": {
+        "collection_UcrfXd": {
+          "type": "collection",
+          "settings": {
+            "collection": "bouquet"
+          }
+        },
+        "collection_NQXUH9": {
+          "type": "collection",
+          "settings": {
+            "collection": "swag"
+          }
+        },
+        "collection_EQEcVV": {
+          "type": "collection",
+          "settings": {
+            "collection": "wreath"
+          }
+        }
+      },
+      "block_order": [
+        "collection_UcrfXd",
+        "collection_NQXUH9",
+        "collection_EQEcVV"
+      ],
+      "custom_css": [
+        ".h2 {color: #b59f6e;}"
+      ],
+      "name": "t:sections.collage.presets.name",
+      "settings": {
+        "heading": "Category",
+        "heading_size": "h2",
+        "desktop_layout": "left",
+        "mobile_layout": "column",
+        "card_styles": "product-card-wrapper",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_T3BYGh": {
+      "type": "featured-collection",
+      "custom_css": [
+        "h2 {color: #b59f6e;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "best-seller",
+        "products_to_show": 4,
+        "title": "BEST SELLER",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-be4b3f3f-7a42-4cf9-909f-1ec5a803a39c",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_xMtCQz": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".h2 {color: #b59f6e;}"
+      ],
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "recommend",
+        "products_to_show": 4,
+        "title": "{{ section.settings.collection.title }}",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-be4b3f3f-7a42-4cf9-909f-1ec5a803a39c",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_UFNzix": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_TUbLhK": {
+          "type": "heading",
+          "settings": {
+            "heading": "Instagram",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_TUbLhK"
+      ],
+      "custom_css": [
+        "h2 {color: #b59f6e;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1757839216377c7eb3": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_mRBDAw": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_mRBDAw"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_YmfNWT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_JcqNVD": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        },
+        "text_T4feRR": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_JcqNVD",
+        "text_T4feRR"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_product_ik7hCL": {
+      "type": "featured-product",
+      "blocks": {
+        "text_eV3eJn": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "subtitle"
+          }
+        },
+        "title_NkjTy6": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h2"
+          }
+        },
+        "price_YnqURm": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_UA4zc3": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_jJiAw7": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_RAyztm": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_gFmLaK": {
+          "type": "share",
+          "settings": {
+            "share_label": "共有"
+          }
+        }
+      },
+      "block_order": [
+        "text_eV3eJn",
+        "title_NkjTy6",
+        "price_YnqURm",
+        "variant_picker_UA4zc3",
+        "quantity_selector_jJiAw7",
+        "buy_buttons_RAyztm",
+        "share_gFmLaK"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "limited-set",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_blog_86fxU4": {
+      "type": "featured-blog",
+      "custom_css": [
+        ".blog__title {color: #b59f6e;}"
+      ],
+      "name": "t:sections.featured-blog.presets.name",
+      "settings": {
+        "blog": "blogs",
+        "post_limit": 3,
+        "heading": "ブログ記事",
+        "heading_size": "h2",
+        "columns_desktop": 3,
+        "show_view_all": true,
+        "show_image": true,
+        "show_date": true,
+        "show_author": false,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "1757587542fcf690cf": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_featured_carousel_WhL9hX": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "maxwidth": 1080
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_featured_carousel_WhL9hX"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "rich_text_zBdYM4",
+    "featured_collection",
+    "featured_collection_7zCgJ4",
+    "collage_XP8PT8",
+    "featured_collection_T3BYGh",
+    "featured_collection_xMtCQz",
+    "rich_text_UFNzix",
+    "1757839216377c7eb3",
+    "rich_text_YmfNWT",
+    "featured_product_ik7hCL",
+    "featured_blog_86fxU4",
+    "1757587542fcf690cf"
+  ]
+}

@@ -1,0 +1,69 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "disabled": true,
+      "settings": {
+        "title": "Collections",
+        "sort": "alphabetical",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "columns_mobile": "2"
+      }
+    },
+    "collection_list_rTf3TW": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_dfQHr4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "new-arrival"
+          }
+        },
+        "featured_collection_k6XrNM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "ranking"
+          }
+        },
+        "featured_collection_QntdbM": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "recommend"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_dfQHr4",
+        "featured_collection_k6XrNM",
+        "featured_collection_QntdbM"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "CATEGORY",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "collection_list_rTf3TW"
+  ]
+}

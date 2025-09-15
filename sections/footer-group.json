@@ -1,0 +1,63 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "link_list_4UDNdJ": {
+          "type": "link_list",
+          "settings": {
+            "heading": "ABOUT",
+            "menu": "footer"
+          }
+        },
+        "link_list_RBDtaq": {
+          "type": "link_list",
+          "settings": {
+            "heading": "POLICY",
+            "menu": "policy"
+          }
+        },
+        "text_cK3ia6": {
+          "type": "text",
+          "settings": {
+            "heading": "Fleur Sereine",
+            "subtext": "<p>フランス語で「穏やかな花」を意味するこの言葉には、心にそっと寄り添い、日常に静かな彩りを添える——そんな想いが込められています。<br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "link_list_4UDNdJ",
+        "link_list_RBDtaq",
+        "text_cK3ia6"
+      ],
+      "settings": {
+        "color_scheme": "scheme-fb6a8089-b669-437f-97d7-2bbd0ba5da26",
+        "newsletter_enable": true,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": false,
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

@@ -1,0 +1,318 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_i9mJb9": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_zaeg9C": {
+          "type": "heading",
+          "settings": {
+            "heading": "よくある質問",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zaeg9C"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/FAQ.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-3",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "collapsible_content_jhMWrU": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_679YR3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ドライフラワーはどれくらいの期間楽しめますか？",
+            "icon": "check_mark",
+            "row_content": "<p>飾る環境にもよりますが、6ヶ月〜1年ほど美しさを保ちます。直射日光・湿気を避けていただくことで、より長持ちします。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_ffPBQy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "花材はすべてドライですか？",
+            "icon": "check_mark",
+            "row_content": "<p>はい、当店ではすべて自然乾燥または低温乾燥で加工したドライフラワーを取り扱っています。一部プリザーブド加工された花材も使用しています。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_WxQ7MR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "香りはありますか？",
+            "icon": "check_mark",
+            "row_content": "<p>ラベンダーなどの一部花材には自然のほのかな香りがありますが、香り重視の商品ではありません。アロマとの併用もおすすめです。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_LfF4aV": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "花びらが落ちやすいのですが、不良品ですか？",
+            "icon": "check_mark",
+            "row_content": "<p>ドライフラワーの特性上、配送時や設置時に花びらや葉が多少落ちることがありますが、品質には問題ございません。</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_679YR3",
+        "collapsible_row_ffPBQy",
+        "collapsible_row_WxQ7MR",
+        "collapsible_row_LfF4aV"
+      ],
+      "custom_css": [
+        "h2 {padding: 1rem 2rem; background: #99ad95; color: #fff;}"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "<strong>商品について</strong>",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 80,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_B6RCpw": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_RJUnTD": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "どこに飾るのがいいですか？",
+            "icon": "check_mark",
+            "row_content": "<p>直射日光・湿気を避けて、風通しの良い場所に飾っていただくのがおすすめです。棚の上や玄関、寝室などに最適です。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_nL7RWy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ホコリがついたらどうすればいいですか？",
+            "icon": "check_mark",
+            "row_content": "<p>ドライヤーの冷風（弱風）を離して当てると、ホコリが優しく吹き飛びます。直接こすったり水拭きは避けてください。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_rHVEpX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "エアコンの風が当たっても大丈夫ですか？",
+            "icon": "check_mark",
+            "row_content": "<p>長時間直接風が当たると乾燥しすぎて脆くなることがあるため、できるだけ風が当たりにくい場所に飾ってください。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_4kmnfq": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "花瓶がないと飾れませんか？",
+            "icon": "check_mark",
+            "row_content": "<p>壁にかけるスワッグタイプや、そのまま立てかけるタイプもご用意しております。花瓶なしでも楽しめます。</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_RJUnTD",
+        "collapsible_row_nL7RWy",
+        "collapsible_row_rHVEpX",
+        "collapsible_row_4kmnfq"
+      ],
+      "custom_css": [
+        "h2 {padding: 1rem 2rem; background: #99ad95; color: #fff;}"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "<strong>お手入れ・飾り方</strong>",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_46h3KC": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_ckmhV8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ギフトラッピングはできますか？",
+            "icon": "check_mark",
+            "row_content": "<p>はい、すべての商品にラッピングオプションをご用意しています。ナチュラルで上品なラッピングを心がけています。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KJQRBc": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "メッセージカードは付けられますか？",
+            "icon": "check_mark",
+            "row_content": "<p>はい、無料でオリジナルメッセージカードをお付けします。カート画面でメッセージ内容をご記入ください。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GwLMWb": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "相手に直接届けることはできますか？",
+            "icon": "check_mark",
+            "row_content": "<p>可能です。お届け先を別住所に指定いただければ、納品書などの価格情報は同梱せずに発送いたします。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GYXmHy": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "ギフトセットにはどんな種類がありますか？",
+            "icon": "check_mark",
+            "row_content": "<p>季節限定ブーケ＋花瓶、ミニリース＋メッセージカード、アソートセットなど、用途別に3タイプのギフトセットをご用意しています。</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_ckmhV8",
+        "collapsible_row_KJQRBc",
+        "collapsible_row_GwLMWb",
+        "collapsible_row_GYXmHy"
+      ],
+      "custom_css": [
+        "h2 {padding: 1rem 2rem; background: #99ad95; color: #fff;}"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "<strong>ギフト・包装について</strong>",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_TPbnAM": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_iKGMe3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "注文からどれくらいで届きますか？",
+            "icon": "check_mark",
+            "row_content": "<p>通常1〜2営業日以内に発送いたします。繁忙期（母の日・年末など）は3〜5営業日かかる場合がございます。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_g48FzK": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "配送料はいくらですか？",
+            "icon": "check_mark",
+            "row_content": "<p>全国一律700円（税抜）でお届けします（沖縄・離島は+500円）。5,000円以上のご購入で送料無料です。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_396DWk": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "支払い方法は何がありますか？",
+            "icon": "check_mark",
+            "row_content": "<p>クレジットカード（Visa、Mastercard、JCB等）、銀行振込がご利用いただけます。</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_xaYeMM": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "定期便はいつから始まりますか？",
+            "icon": "check_mark",
+            "row_content": "<p>ただいま準備中です。季節のおすすめ花材が毎月届くサブスクリプションサービスを近日中に開始予定です。お知らせはメルマガでも配信予定です。</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_iKGMe3",
+        "collapsible_row_g48FzK",
+        "collapsible_row_396DWk",
+        "collapsible_row_xaYeMM"
+      ],
+      "custom_css": [
+        "h2 {padding: 1rem 2rem; background: #99ad95; color: #fff;}"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "<strong>配送・購入について</strong>",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_i9mJb9",
+    "collapsible_content_jhMWrU",
+    "collapsible_content_B6RCpw",
+    "collapsible_content_46h3KC",
+    "collapsible_content_TPbnAM"
+  ]
+}
